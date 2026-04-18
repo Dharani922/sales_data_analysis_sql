@@ -24,7 +24,7 @@ Even though the dataset is small, the same approach can be used for real-world d
 
 ---
 
-## Key Things I Found
+## Key Insights
 
 - Some products (like electronics) generate more revenue than others  
 - A few customers contribute a large part of the total sales  
@@ -34,7 +34,7 @@ Even though the dataset is small, the same approach can be used for real-world d
 
 ---
 
-## What This Means
+## Business Recommendations
 
 - The business can focus more on high-performing products  
 - It’s important to keep high-value customers engaged  
@@ -45,8 +45,7 @@ Even though the dataset is small, the same approach can be used for real-world d
 
 ## Tools Used
 - SQL (MySQL)
-- GitHub
-
+ 
 ---
 
 ## Project Files
